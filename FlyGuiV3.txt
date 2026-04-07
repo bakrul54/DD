@@ -181,7 +181,7 @@ onof.MouseButton1Down:connect(function()
 				local hum = chr and chr:FindFirstChildWhichIsA("Humanoid")
 				while tpwalking and hb:Wait() and chr and hum and hum.Parent do
 					if hum.MoveDirection.Magnitude > 0 then
-						chr:TranslateBy(hum.MoveDirection)
+						chr:TranslateBy(hum.MoveDirection * (speeds * 0.5))
 					end
 				end
 
@@ -404,7 +404,7 @@ plus.MouseButton1Down:connect(function()
 				local hum = chr and chr:FindFirstChildWhichIsA("Humanoid")
 				while tpwalking and hb:Wait() and chr and hum and hum.Parent do
 					if hum.MoveDirection.Magnitude > 0 then
-						chr:TranslateBy(hum.MoveDirection)
+						chr:TranslateBy(hum.MoveDirection * (speeds * 0.5))
 					end
 				end
 
@@ -433,7 +433,7 @@ mine.MouseButton1Down:connect(function()
 					local hum = chr and chr:FindFirstChildWhichIsA("Humanoid")
 					while tpwalking and hb:Wait() and chr and hum and hum.Parent do
 						if hum.MoveDirection.Magnitude > 0 then
-							chr:TranslateBy(hum.MoveDirection)
+							chr:TranslateBy(hum.MoveDirection * (speeds * 0.5))
 						end
 					end
 
